@@ -1,0 +1,4 @@
+interface:
+  display_name: "SMI 操作大师"
+  short_description: "直接操控 Windows 版 SMI，完成井震标定、解释、构造成图、属性分析与叠后反演课设"
+  default_prompt: "使用 $smi-operator 接管本机 SMI，在指定教学工区完成本次实验，并核验软件中的结果。"
