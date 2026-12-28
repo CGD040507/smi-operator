@@ -1,0 +1,57 @@
+{
+  "project": "Synthetic_block_demo",
+  "name": "H1",
+  "shape": [
+    33,
+    41,
+    101
+  ],
+  "origin_LT": [
+    100,
+    200
+  ],
+  "grid_start_LT": [
+    100,
+    200
+  ],
+  "step_LT": [
+    4,
+    4
+  ],
+  "t0_ms": 600,
+  "dt_ms": 2,
+  "samples": [
+    0,
+    101
+  ],
+  "black_sign": 1,
+  "peak_floor": 0.1,
+  "step_ms": 4,
+  "bend_ms": 2,
+  "tie_ms": 1,
+  "search_ms": 4,
+  "max_gap": 8,
+  "grid_jump_ms": 15,
+  "max_repair_ms": 15,
+  "sections": [
+    "L116",
+    "T212"
+  ],
+  "amplitude": {
+    "path": "amplitude.npy",
+    "dtype": "<f4"
+  },
+  "horizon": {
+    "path": "picks.npy",
+    "dtype": "<f4",
+    "null": -9999
+  },
+  "blocks": {
+    "path": "blocks.npy",
+    "dtype": "|u1"
+  },
+  "locked": {
+    "path": "locked.npy",
+    "dtype": "|u1"
+  }
+}

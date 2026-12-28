@@ -19,9 +19,32 @@
 | 章节 | 内容与操作说明 |
 | --- | --- |
 | 准备 | [建工区、导入数据、检查 SEG-Y 与井资料](references/course-data.md) |
-| 2.1–2.3 | [合成记录标定、地震层位解释与断层解释](references/tie-interpret.md) |
+| 2.1 | [井震标定与剖面拾取](references/tie-interpret.md) |
+| 2.2 | [4×4 层位加密、黑色波峰追踪、跳点修复与闭合检查](references/horizon-tracking.md) |
+| 2.3 | [沿层断裂增强、8×8 断层追踪、穿层检查与断层棒导入](references/fault-tracking.md) |
 | 2.4–2.6 | [速度场建立、构造图分析与敏感地震属性分析](references/maps-attributes.md) |
 | 2.7 | [岩石物理分析、谱模拟反演、波形指示反演与成果对比](references/inversion.md) |
+
+## 层位和断层模块
+
+计算脚本使用 Python 3.11 或更高版本。在解压后的技能目录中执行以下命令，查看参数。
+
+```powershell
+python -m pip install numpy scipy Pillow
+python scripts/horizon_track.py --help
+python scripts/fault_track.py --help
+```
+
+- [层位配置示例](references/horizon-example.json) 支持检查、加密和修复。按工区实际极性设定黑峰，使用断块编号与锁定点保护断距和控制点。只有合并面时输出两向邻道预测差，独立闭合检查需要两套分开拾取的输入。
+- [断层配置示例](references/fault-example.json) 支持预览、拟合和五列 DAT 回读。先在正交剖面核实断点，再调整控制和端点。派生棒的交会误差只反映几何一致性。
+- 配置中的数组为数值型 NPY 文件。输入体按 L、T、时间排列，层位时间用毫秒。输出目录应在工区外，脚本不会改写原始解释。公开包不含真实工区、控制点或专用复现配置。
+
+从源码仓库根目录可运行以下合成数据测试。测试在临时目录生成数据，无需启动 SMI。
+
+```powershell
+python -B tests/test_horizon.py .
+python -B tests/test_fault.py .
+```
 
 ## 验证范围
 

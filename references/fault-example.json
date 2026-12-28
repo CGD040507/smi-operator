@@ -1,0 +1,94 @@
+{
+  "project": "Synthetic_demo",
+  "shape": [
+    33,
+    49,
+    151
+  ],
+  "origin_LT": [
+    100,
+    200
+  ],
+  "xy_origin": [
+    5000,
+    9000
+  ],
+  "xy_per_L": [
+    -12,
+    16
+  ],
+  "xy_per_T": [
+    8,
+    6
+  ],
+  "t0_ms": 600,
+  "dt_ms": 2,
+  "samples": [
+    0,
+    151
+  ],
+  "grid_start_LT": [
+    100,
+    200
+  ],
+  "step_LT": [
+    4,
+    8
+  ],
+  "amplitude_scale": 1,
+  "coherence_reference": 0.92,
+  "primary": "L",
+  "sections": [
+    "L116",
+    "T224"
+  ],
+  "amplitude": {
+    "path": "amplitude.npy",
+    "dtype": "<f4"
+  },
+  "coherence": {
+    "path": "coherence.npy",
+    "dtype": "<f4"
+  },
+  "horizons": {
+    "H1": {
+      "path": "H1.npy",
+      "dtype": "<f4",
+      "null": -9999
+    },
+    "H2": {
+      "path": "H2.npy",
+      "dtype": "<f4",
+      "null": -9999
+    }
+  },
+  "faults": [
+    {
+      "name": "DEMO_F01",
+      "status": "candidate",
+      "sign": 1,
+      "controls": [
+        [
+          104,
+          207,
+          217,
+          227
+        ],
+        [
+          116,
+          214,
+          224,
+          234
+        ],
+        [
+          128,
+          221,
+          231,
+          241
+        ]
+      ],
+      "top_ms": 650,
+      "bottom_ms": 850
+    }
+  ]
+}
